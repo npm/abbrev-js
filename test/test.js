@@ -5,6 +5,16 @@ const util = require('util')
 
 const suite = [
   [
+    ['🚀run', 'go🚀', 'go!'],
+    { '🚀': '🚀run',
+      '🚀r': '🚀run',
+      '🚀ru': '🚀run',
+      '🚀run': '🚀run',
+      'go🚀': 'go🚀',
+      'go!': 'go!',
+    },
+  ],
+  [
     'test',
     { t: 'test', te: 'test', tes: 'test', test: 'test' },
   ], [
